@@ -1,0 +1,14 @@
+test_failed_tool_logged (test_app.Tests.test_failed_tool_logged) ... ok
+test_full_pipeline (test_app.Tests.test_full_pipeline) ... ok
+test_missing_review_blocks_release (test_app.Tests.test_missing_review_blocks_release) ... ok
+test_no_evidence_blocks (test_app.Tests.test_no_evidence_blocks) ... ok
+test_tool_limit (test_app.Tests.test_tool_limit) ... ok
+test_writer_retry (test_app.Tests.test_writer_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
+Saved: /tmp/tmpmjy0ggjp/run | 3 reviewer catches | 7 logged calls
+Writer attempt 1 failed format validation: ValueError
+Saved: /tmp/tmp1q970l1k/run | 2 reviewer catches | 8 logged calls
